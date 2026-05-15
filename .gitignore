@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Environment
+.env
+.venv/
+venv/
+env/
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Large model files - keep only the best model
+models/lgbm_tuned.pkl
+models/stacking.pkl
+models/random_forest.pkl
+models/xgboost.pkl
+models/logistic_regression.pkl
+models/feature_list_v2.pkl
+
+# Reports (generated output, not source)
+reports/
